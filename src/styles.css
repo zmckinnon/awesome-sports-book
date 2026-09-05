@@ -1,0 +1,357 @@
+:root {
+  color: #172016;
+  background: #fff8df;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --cream: #fff8df;
+  --ink: #172016;
+  --green: #245039;
+  --lime: #c9f43f;
+  --orange: #ef6948;
+  --gold: #f2b934;
+  --line: rgba(23, 32, 22, 0.17);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 10% 20%, rgba(23, 32, 22, 0.09) 0 1.5px, transparent 2px),
+    var(--cream);
+  background-size: 27px 27px, auto;
+}
+
+p {
+  margin-top: 0;
+}
+
+.coming-soon {
+  min-height: 100svh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  overflow: hidden;
+}
+
+.site-header,
+.site-footer {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 78px;
+  padding: 0 clamp(22px, 4.5vw, 72px);
+  border-color: var(--line);
+  border-style: solid;
+  border-width: 0;
+}
+
+.site-header {
+  border-bottom-width: 1px;
+}
+
+.site-header img {
+  width: 46px;
+  height: 46px;
+  transform: rotate(-7deg);
+}
+
+.site-header p,
+.site-footer p {
+  margin-bottom: 0;
+  font-size: 0.64rem;
+  font-weight: 900;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}
+
+.hero {
+  position: relative;
+  min-width: 0;
+  min-height: 650px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 90px 24px 85px;
+  isolation: isolate;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  z-index: -2;
+  width: min(70vw, 1040px);
+  aspect-ratio: 1.85;
+  border-radius: 50%;
+  background: var(--lime);
+  transform: rotate(-3deg);
+  box-shadow: inset 0 0 0 2px rgba(23, 32, 22, 0.08);
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: min(58vw, 850px);
+  aspect-ratio: 2.2;
+  border: 2px solid rgba(23, 32, 22, 0.1);
+  border-radius: 50%;
+  transform: rotate(4deg);
+}
+
+.brand-logo {
+  width: min(670px, 66vw);
+  height: auto;
+  animation: pop-in 650ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.tagline {
+  margin: 27px 0 11px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.25rem, 1.8vw, 1.65rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  text-align: center;
+}
+
+.tagline em {
+  color: var(--orange);
+  font-weight: inherit;
+}
+
+.intro {
+  max-width: 510px;
+  margin-bottom: 0;
+  color: rgba(23, 32, 22, 0.66);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.coming-soon-sticker {
+  position: absolute;
+  z-index: 3;
+  top: 12%;
+  right: max(7vw, calc((100vw - 1150px) / 2));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 116px;
+  height: 116px;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  background: var(--orange);
+  color: var(--cream);
+  line-height: 0.92;
+  text-transform: uppercase;
+  transform: rotate(10deg);
+  box-shadow: 7px 8px 0 var(--ink);
+}
+
+.coming-soon-sticker span {
+  font-size: 0.59rem;
+  font-weight: 900;
+  letter-spacing: 0.15em;
+}
+
+.coming-soon-sticker strong {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.65rem;
+  letter-spacing: -0.05em;
+}
+
+.spark {
+  position: absolute;
+  width: 52px;
+}
+
+.spark--orange {
+  left: 8%;
+  bottom: 21%;
+  fill: var(--orange);
+  transform: rotate(-9deg);
+}
+
+.spark--green {
+  top: 16%;
+  left: 15%;
+  width: 35px;
+  fill: var(--green);
+  transform: rotate(14deg);
+}
+
+.court-lines {
+  position: absolute;
+  z-index: -3;
+  right: -150px;
+  bottom: -170px;
+  width: 430px;
+  height: 430px;
+  border: 2px solid rgba(36, 80, 57, 0.18);
+  border-radius: 50%;
+}
+
+.court-lines::before,
+.court-lines::after,
+.court-lines span {
+  content: "";
+  position: absolute;
+  background: rgba(36, 80, 57, 0.18);
+}
+
+.court-lines::before {
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 2px;
+}
+
+.court-lines::after {
+  top: 0;
+  left: 50%;
+  width: 2px;
+  height: 100%;
+}
+
+.court-lines span {
+  inset: 82px;
+  border: 2px solid rgba(36, 80, 57, 0.18);
+  border-radius: 50%;
+  background: transparent;
+}
+
+.site-footer {
+  min-height: 68px;
+  border-top-width: 1px;
+}
+
+.site-footer span {
+  color: var(--orange);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.94) rotate(-2deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(0);
+  }
+}
+
+@media (max-width: 720px) {
+  .hero {
+    min-height: 700px;
+    padding-top: 120px;
+    padding-bottom: 100px;
+  }
+
+  .hero::before {
+    width: 124vw;
+    aspect-ratio: 1.2;
+  }
+
+  .hero::after {
+    width: 100vw;
+    aspect-ratio: 1.35;
+  }
+
+  .brand-logo {
+    width: min(640px, 98vw);
+  }
+
+  .coming-soon-sticker {
+    top: 38px;
+    right: 24px;
+    width: 88px;
+    height: 88px;
+    box-shadow: 5px 6px 0 var(--ink);
+  }
+
+  .coming-soon-sticker strong {
+    font-size: 1.27rem;
+  }
+
+  .spark--orange {
+    left: 18px;
+    bottom: 12%;
+    width: 38px;
+  }
+
+  .spark--green {
+    top: 14%;
+    left: 22px;
+    width: 27px;
+  }
+
+  .court-lines {
+    right: -230px;
+  }
+}
+
+@media (max-width: 480px) {
+  .site-header,
+  .site-footer {
+    min-height: 72px;
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  .site-header p {
+    max-width: 170px;
+    text-align: right;
+    line-height: 1.4;
+  }
+
+  .hero {
+    min-height: 670px;
+  }
+
+  .brand-logo {
+    width: 100%;
+    max-width: 430px;
+  }
+
+  .tagline {
+    max-width: 330px;
+    font-size: 1.32rem;
+  }
+
+  .intro {
+    max-width: 310px;
+    font-size: 0.95rem;
+  }
+
+  .site-footer p {
+    font-size: 0.53rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
