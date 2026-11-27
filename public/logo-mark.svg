@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
   <title id="title">Awesome Sports Book mark</title>
-  <desc id="desc">Updated open book sports mark</desc>
-  <rect x="10" y="10" width="220" height="220" rx="28" fill="#245039"/>
-  <path d="M40 55h160v120c-26-10-52 4-80 22-28-18-54-32-80-22V55Z" fill="#fff8df"/>
-  <path d="M120 75v100M60 70c22-3 40 6 55 20M180 70c-22-3-40 6-55 20" fill="none" stroke="#172016" stroke-width="6" stroke-linecap="round"/>
-  <circle cx="120" cy="90" r="16" fill="#ef6948"/>
-  <path d="m120 78 3 9 9-2-6.5 7 6.5 7-9-2-3 9-3-9-9 2 6.5-7-6.5-7 9 2L120 78Z" fill="#fff8df"/>
+  <desc id="desc">Circular badge with open book and spark</desc>
+  <circle cx="120" cy="120" r="112" fill="#172016"/>
+  <circle cx="120" cy="120" r="98" fill="none" stroke="#c9f43f" stroke-width="3" stroke-dasharray="4 6"/>
+  <path d="M48 70c22-6 44 2 72 20 28-18 50-26 72-20v100c-20-5-42 2-72 18-30-16-52-23-72-18V70Z" fill="#fff8df"/>
+  <path d="M120 90v85M65 82c20-3 38 5 55 18M175 82c-20-3-38 5-55 18" fill="none" stroke="#172016" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="120" cy="102" r="16" fill="#ef6948"/>
+  <path d="m120 90 3 9 9.5-2-6.5 7 6.5 7-9.5-2-3 9-3-9-9.5 2 6.5-7-6.5-7 9.5 2L120 90Z" fill="#fff8df"/>
 </svg>
