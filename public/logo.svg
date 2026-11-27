@@ -1,19 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-labelledby="title desc">
   <title id="title">Awesome Sports Book</title>
-  <desc id="desc">New logo: dynamic book mark with motion and bold type</desc>
-  <g transform="translate(30 30)">
-    <circle cx="110" cy="110" r="105" fill="#172016"/>
-    <circle cx="110" cy="110" r="92" fill="none" stroke="#c9f43f" stroke-width="3" stroke-dasharray="4 6"/>
-    <path d="M45 65c20-5 40 2 65 18 25-16 45-23 65-18v95c-18-4-38 2-65 16-27-14-47-20-65-16V65Z" fill="#fff8df"/>
-    <path d="M110 83v80M60 78c18-2 35 4 50 16M160 78c-18-2-35 4-50 16" fill="none" stroke="#172016" stroke-width="5" stroke-linecap="round"/>
-    <circle cx="110" cy="95" r="15" fill="#ef6948"/>
-    <path d="m110 83 2.8 8.5 9-2-6.2 6.8 6.2 6.7-9-2-2.8 8.6-2.8-8.6-9 2 6.2-6.7-6.2-6.8 9 2L110 83Z" fill="#fff8df"/>
-    <path d="M30 180c30-10 60 5 80 20 20-15 50-30 80-20" fill="none" stroke="#ef6948" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  <desc id="desc">Bold new logo with geometric book and motion</desc>
+  <g transform="translate(40 40)">
+    <rect x="0" y="0" width="180" height="180" rx="20" fill="#ef6948"/>
+    <path d="M30 40h120v110c-18-6-38 4-60 18-22-14-42-24-60-18V40Z" fill="#fff8df"/>
+    <path d="M90 60v80M45 55c15-2 30 4 45 14M135 55c-15-2-30 4-45 14" fill="none" stroke="#172016" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="90" cy="75" r="12" fill="#245039"/>
+    <path d="M20 150c25-8 50 4 70 16 20-12 45-24 70-16" fill="none" stroke="#172016" stroke-width="4" stroke-linecap="round"/>
   </g>
-  <g transform="translate(280 50)">
-    <text x="0" y="45" fill="#ef6948" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="900" letter-spacing="5">AWESOME</text>
-    <text x="0" y="125" fill="#172016" font-family="Georgia, Times New Roman, serif" font-size="88" font-weight="700" letter-spacing="-4">Sports</text>
-    <text x="0" y="200" fill="#172016" font-family="Georgia, Times New Roman, serif" font-size="88" font-weight="700" letter-spacing="-4">Book</text>
-    <path d="M0 215h300" fill="none" stroke="#c9f43f" stroke-width="7" stroke-linecap="round"/>
+  <g transform="translate(260 55)">
+    <text x="0" y="40" fill="#ef6948" font-family="Arial Black, Arial, sans-serif" font-size="22" font-weight="900" letter-spacing="4">AWESOME</text>
+    <text x="0" y="115" fill="#172016" font-family="Georgia, serif" font-size="80" font-weight="700">Sports</text>
+    <text x="0" y="185" fill="#172016" font-family="Georgia, serif" font-size="80" font-weight="700">Book</text>
+    <rect x="0" y="200" width="260" height="6" fill="#c9f43f" rx="3"/>
   </g>
 </svg>
