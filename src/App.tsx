@@ -27,7 +27,7 @@ function App() {
 
         <img
           className="brand-logo"
-          src="/logo-photo.jpg"
+          src="/logo-sports.jpg"
           alt="Awesome Sports Book"
         />
         <h1 id="page-title" className="visually-hidden">Awesome Sports Book</h1>
