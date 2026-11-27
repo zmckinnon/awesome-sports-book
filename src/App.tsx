@@ -10,6 +10,7 @@ function App() {
   return (
     <main className="coming-soon">
       <header className="site-header">
+        <div className="home-square">HOME</div>
         <img src="/logo-mark.svg" alt="" />
         <p>For people who love the game</p>
       </header>
@@ -35,7 +36,7 @@ function App() {
           Big games. Great books. <em>Awesome stories.</em>
         </p>
         <p className="intro">
-          A new home for the sports books you can&apos;t stop talking about.
+          A new home for the sports books you can't stop talking about.
         </p>
       </section>
 
