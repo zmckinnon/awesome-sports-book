@@ -38,6 +38,15 @@ function App() {
         <p className="intro">
           A new home for the sports books you can't stop talking about.
         </p>
+
+        <div className="sports-items" aria-hidden="true">
+          <img src="/football.jpg" alt="" />
+          <img src="/baseball.jpg" alt="" />
+          <img src="/golf.jpg" alt="" />
+          <img src="/soccer.jpg" alt="" />
+          <img src="/hockey.jpg" alt="" />
+          <img src="/arrow.svg" alt="" />
+        </div>
       </section>
 
       <footer className="site-footer">
